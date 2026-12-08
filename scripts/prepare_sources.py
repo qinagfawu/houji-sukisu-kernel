@@ -352,6 +352,11 @@ def configure_kernel(common_dir: str) -> None:
         "CONFIG_OVERLAY_FS=y",
         "CONFIG_TMPFS_XATTR=y",
         "CONFIG_TMPFS_POSIX_ACL=y",
+        "CONFIG_CGROUP_PIDS=y",
+        "CONFIG_CGROUP_DEVICE=y",
+        "CONFIG_CGROUP_NET_PRIO=y",
+        "CONFIG_CGROUP_NET_CLASSID=y",
+        "CONFIG_USER_NS=y",
     ]
     if not cfg.endswith("\n"):
         cfg += "\n"
