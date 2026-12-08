@@ -352,6 +352,11 @@ def configure_kernel(common_dir: str) -> None:
         "CONFIG_OVERLAY_FS=y",
         "CONFIG_TMPFS_XATTR=y",
         "CONFIG_TMPFS_POSIX_ACL=y",
+        "CONFIG_NF_TABLES=y",
+        "CONFIG_MACVLAN=y",
+        "CONFIG_IPVLAN=y",
+        "CONFIG_VXLAN=y",
+        "CONFIG_DUMMY=y",
     ]
     if not cfg.endswith("\n"):
         cfg += "\n"
