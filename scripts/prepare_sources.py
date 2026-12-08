@@ -352,6 +352,11 @@ def configure_kernel(common_dir: str) -> None:
         "CONFIG_OVERLAY_FS=y",
         "CONFIG_TMPFS_XATTR=y",
         "CONFIG_TMPFS_POSIX_ACL=y",
+        "CONFIG_NETFILTER_XT_MATCH_ADDRTYPE=y",
+        "CONFIG_BRIDGE_NETFILTER=y",
+        "CONFIG_NETFILTER_XT_TARGET_CHECKSUM=y",
+        "CONFIG_IP6_NF_NAT=y",
+        "CONFIG_IP6_NF_FILTER=y",
     ]
     if not cfg.endswith("\n"):
         cfg += "\n"
