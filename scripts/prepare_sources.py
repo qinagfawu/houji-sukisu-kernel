@@ -352,23 +352,6 @@ def configure_kernel(common_dir: str) -> None:
         "CONFIG_OVERLAY_FS=y",
         "CONFIG_TMPFS_XATTR=y",
         "CONFIG_TMPFS_POSIX_ACL=y",
-        "",
-        "# Docker support (added by DSH)",
-        "CONFIG_NETFILTER_XT_MATCH_ADDRTYPE=y",
-        "CONFIG_BRIDGE_NETFILTER=y",
-        "CONFIG_NETFILTER_XT_TARGET_CHECKSUM=y",
-        "CONFIG_IP6_NF_NAT=y",
-        "CONFIG_IP6_NF_FILTER=y",
-        "CONFIG_CGROUP_PIDS=y",
-        "CONFIG_CGROUP_DEVICE=y",
-        "CONFIG_CGROUP_NET_PRIO=y",
-        "CONFIG_CGROUP_NET_CLASSID=y",
-        "CONFIG_USER_NS=y",
-        "CONFIG_MACVLAN=y",
-        "CONFIG_IPVLAN=y",
-        "CONFIG_VXLAN=y",
-        "CONFIG_NF_TABLES=y",
-        "CONFIG_DUMMY=y",
     ]
     if not cfg.endswith("\n"):
         cfg += "\n"
